@@ -1,0 +1,9 @@
+services:
+  - type: static
+    name: song-ui
+    env: static
+    buildCommand: npm run build
+    publishPath: dist
+    envVars:
+      - key: VITE_SONGS_ENDPOINT
+        value: https://song-api-h76m.onrender.com/yabut/songs
